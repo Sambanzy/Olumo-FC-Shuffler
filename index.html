@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Olumo FC Shuffle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Olumo FC Team Generator</h1>
+
+    <label for="playerNames" class="hint">Enter player names (one per line or comma separated):</label>
+    <textarea id="playerNames" placeholder="Jackson, Michael, Damas, Samlarry, Azu ..."></textarea>
+
+    <div class="controls">
+      <button id="shuffleButton">Shuffle into Teams (4 per team)</button>
+      <button id="clearButton" class="muted">Clear</button>
+    </div>
+
+    <div id="summary" class="summary"></div>
+
+    <div class="teams" id="teamsContainer"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
